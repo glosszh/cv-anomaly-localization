@@ -1,0 +1,3161 @@
+[
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_large",
+  "description_en": "a photo of a bottle with a large crack",
+  "description_cn": "瓶子出现大面积破裂",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken_large 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_large",
+  "description_en": "A large crack — clearly visible on the bottle",
+  "description_cn": "大面积破裂，在瓶子表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken_large 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_large",
+  "description_en": "A large crack near the neck of the bottle",
+  "description_cn": "瓶子的瓶口附近出现大面积破裂",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken_large 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_small",
+  "description_en": "a photo of a bottle with a small crack",
+  "description_cn": "瓶子出现小范围破裂",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken_small 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_small",
+  "description_en": "A small crack — clearly visible on the bottle",
+  "description_cn": "小范围破裂，在瓶子表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken_small 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_small",
+  "description_en": "A small crack near the neck of the bottle",
+  "description_cn": "瓶子的瓶口附近出现小范围破裂",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken_small 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "contamination",
+  "description_en": "a photo of a bottle with contamination stains",
+  "description_cn": "瓶子出现污染痕迹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "contamination",
+  "description_en": "Contamination stains — clearly visible on the bottle",
+  "description_cn": "污染痕迹，在瓶子表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "contamination",
+  "description_en": "Contamination stains near the neck of the bottle",
+  "description_cn": "瓶子的瓶口附近出现污染痕迹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": null,
+  "description_en": "a flawless bottle with a smooth, clean surface",
+  "description_cn": "完好无损的瓶子，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": null,
+  "description_en": "a normal bottle with uniform colour and no marks",
+  "description_cn": "正常的瓶子，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": null,
+  "description_en": "an intact bottle with its usual shape and texture",
+  "description_cn": "完好的瓶子，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": null,
+  "description_en": "a good bottle with no scratches, cracks or stains",
+  "description_cn": "完好的瓶子，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": null,
+  "description_en": "a defect-free bottle photographed under normal lighting",
+  "description_cn": "没有毛病的瓶子，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": null,
+  "description_en": "a normal bottle, clean and undamaged",
+  "description_cn": "正常的瓶子，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "bent_wire",
+  "description_en": "a photo of a cable with a bent wire",
+  "description_cn": "线缆出现导线弯曲变形",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent_wire 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "bent_wire",
+  "description_en": "A bent wire — clearly visible on the cable",
+  "description_cn": "导线弯曲变形，在线缆表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent_wire 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "bent_wire",
+  "description_en": "A bent wire near the connector of the cable",
+  "description_cn": "线缆的接头附近出现导线弯曲变形",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent_wire 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "cable_swap",
+  "description_en": "a photo of a cable with swapped out of place",
+  "description_cn": "线缆出现位置错乱",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cable_swap 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "cable_swap",
+  "description_en": "Swapped out of place — clearly visible on the cable",
+  "description_cn": "位置错乱，在线缆表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cable_swap 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "cable_swap",
+  "description_en": "Swapped out of place near the connector of the cable",
+  "description_cn": "线缆的接头附近出现位置错乱",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cable_swap 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "combined",
+  "description_en": "a photo of a cable that is both bent and has its outer insulation cut",
+  "description_cn": "线缆既弯曲、外层绝缘又被割开",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "combined",
+  "description_en": "a cable with a missing wire and a hole poked through the insulation",
+  "description_cn": "线缆缺一根导线、绝缘层还被戳了个洞",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "combined",
+  "description_en": "a cable that is swapped out of place with a cut in the inner insulation",
+  "description_cn": "线缆位置错乱、内层绝缘还被割开",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "cut_inner_insulation",
+  "description_en": "a photo of a cable with a cut in the inner insulation",
+  "description_cn": "线缆出现内层绝缘被割开",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut_inner_insulation 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "cut_inner_insulation",
+  "description_en": "A cut in the inner insulation — clearly visible on the cable",
+  "description_cn": "内层绝缘被割开，在线缆表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut_inner_insulation 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "cut_inner_insulation",
+  "description_en": "A cut in the inner insulation near the connector of the cable",
+  "description_cn": "线缆的接头附近出现内层绝缘被割开",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut_inner_insulation 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "cut_outer_insulation",
+  "description_en": "a photo of a cable with a cut in the outer insulation",
+  "description_cn": "线缆出现外层绝缘被割开",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut_outer_insulation 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "cut_outer_insulation",
+  "description_en": "A cut in the outer insulation — clearly visible on the cable",
+  "description_cn": "外层绝缘被割开，在线缆表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut_outer_insulation 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "cut_outer_insulation",
+  "description_en": "A cut in the outer insulation near the connector of the cable",
+  "description_cn": "线缆的接头附近出现外层绝缘被割开",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut_outer_insulation 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "missing_cable",
+  "description_en": "a photo of a cable with one missing from the set",
+  "description_cn": "线缆出现整根线缺失",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 missing_cable 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "missing_cable",
+  "description_en": "One missing from the set — clearly visible on the cable",
+  "description_cn": "整根线缺失，在线缆表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 missing_cable 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "missing_cable",
+  "description_en": "One missing from the set near the connector of the cable",
+  "description_cn": "线缆的接头附近出现整根线缺失",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 missing_cable 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "missing_wire",
+  "description_en": "a photo of a cable with a missing wire",
+  "description_cn": "线缆出现缺少一根导线",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 missing_wire 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "missing_wire",
+  "description_en": "A missing wire — clearly visible on the cable",
+  "description_cn": "缺少一根导线，在线缆表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 missing_wire 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "missing_wire",
+  "description_en": "A missing wire near the connector of the cable",
+  "description_cn": "线缆的接头附近出现缺少一根导线",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 missing_wire 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "poke_insulation",
+  "description_en": "a photo of a cable with a small hole poked through the insulation",
+  "description_cn": "线缆出现绝缘层被戳出小孔",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 poke_insulation 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "poke_insulation",
+  "description_en": "A small hole poked through the insulation — clearly visible on the cable",
+  "description_cn": "绝缘层被戳出小孔，在线缆表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 poke_insulation 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": "poke_insulation",
+  "description_en": "A small hole poked through the insulation near the connector of the cable",
+  "description_cn": "线缆的接头附近出现绝缘层被戳出小孔",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 poke_insulation 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": null,
+  "description_en": "a flawless cable with a smooth, clean surface",
+  "description_cn": "完好无损的线缆，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": null,
+  "description_en": "a normal cable with uniform colour and no marks",
+  "description_cn": "正常的线缆，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": null,
+  "description_en": "an intact cable with its usual shape and texture",
+  "description_cn": "完好的线缆，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": null,
+  "description_en": "a good cable with no scratches, cracks or stains",
+  "description_cn": "完好的线缆，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": null,
+  "description_en": "a defect-free cable photographed under normal lighting",
+  "description_cn": "没有毛病的线缆，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "cable",
+  "class_cn": "线缆",
+  "defect_type": null,
+  "description_en": "a normal cable, clean and undamaged",
+  "description_cn": "正常的线缆，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "crack",
+  "description_en": "a photo of a capsule with a crack",
+  "description_cn": "胶囊出现裂纹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "crack",
+  "description_en": "A crack — clearly visible on the capsule",
+  "description_cn": "裂纹，在胶囊表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "crack",
+  "description_en": "A crack on the shell of the capsule",
+  "description_cn": "胶囊的壳上出现裂纹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "faulty_imprint",
+  "description_en": "a photo of a capsule with a faulty imprint",
+  "description_cn": "胶囊出现印字错误",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 faulty_imprint 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "faulty_imprint",
+  "description_en": "A faulty imprint — clearly visible on the capsule",
+  "description_cn": "印字错误，在胶囊表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 faulty_imprint 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "faulty_imprint",
+  "description_en": "A faulty imprint on the shell of the capsule",
+  "description_cn": "胶囊的壳上出现印字错误",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 faulty_imprint 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "poke",
+  "description_en": "a photo of a capsule with a small poked hole",
+  "description_cn": "胶囊出现被戳出的小孔",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 poke 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "poke",
+  "description_en": "A small poked hole — clearly visible on the capsule",
+  "description_cn": "被戳出的小孔，在胶囊表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 poke 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "poke",
+  "description_en": "A small poked hole on the shell of the capsule",
+  "description_cn": "胶囊的壳上出现被戳出的小孔",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 poke 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "scratch",
+  "description_en": "a photo of a capsule with a scratch",
+  "description_cn": "胶囊出现划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "scratch",
+  "description_en": "A scratch — clearly visible on the capsule",
+  "description_cn": "划痕，在胶囊表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "scratch",
+  "description_en": "A scratch on the shell of the capsule",
+  "description_cn": "胶囊的壳上出现划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "squeeze",
+  "description_en": "a photo of a capsule with a squeezed, deformed shape",
+  "description_cn": "胶囊出现挤压变形",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 squeeze 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "squeeze",
+  "description_en": "A squeezed, deformed shape — clearly visible on the capsule",
+  "description_cn": "挤压变形，在胶囊表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 squeeze 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": "squeeze",
+  "description_en": "A squeezed, deformed shape on the shell of the capsule",
+  "description_cn": "胶囊的壳上出现挤压变形",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 squeeze 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": null,
+  "description_en": "a flawless capsule with a smooth, clean surface",
+  "description_cn": "完好无损的胶囊，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": null,
+  "description_en": "a normal capsule with uniform colour and no marks",
+  "description_cn": "正常的胶囊，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": null,
+  "description_en": "an intact capsule with its usual shape and texture",
+  "description_cn": "完好的胶囊，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": null,
+  "description_en": "a good capsule with no scratches, cracks or stains",
+  "description_cn": "完好的胶囊，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": null,
+  "description_en": "a defect-free capsule photographed under normal lighting",
+  "description_cn": "没有毛病的胶囊，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "capsule",
+  "class_cn": "胶囊",
+  "defect_type": null,
+  "description_en": "a normal capsule, clean and undamaged",
+  "description_cn": "正常的胶囊，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "color",
+  "description_en": "a photo of a carpet with an abnormal colour patch",
+  "description_cn": "地毯出现颜色异常的区域",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "color",
+  "description_en": "An abnormal colour patch — clearly visible on the carpet",
+  "description_cn": "颜色异常的区域，在地毯表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "color",
+  "description_en": "An abnormal colour patch in the middle of the carpet",
+  "description_cn": "地毯的中部出现颜色异常的区域",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "cut",
+  "description_en": "a photo of a carpet with a cut",
+  "description_cn": "地毯出现被割开的口子",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "cut",
+  "description_en": "A cut — clearly visible on the carpet",
+  "description_cn": "被割开的口子，在地毯表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "cut",
+  "description_en": "A cut in the middle of the carpet",
+  "description_cn": "地毯的中部出现被割开的口子",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "hole",
+  "description_en": "a photo of a carpet with a hole",
+  "description_cn": "地毯出现破洞",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 hole 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "hole",
+  "description_en": "A hole — clearly visible on the carpet",
+  "description_cn": "破洞，在地毯表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 hole 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "hole",
+  "description_en": "A hole in the middle of the carpet",
+  "description_cn": "地毯的中部出现破洞",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 hole 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "metal_contamination",
+  "description_en": "a photo of a carpet with metal contamination",
+  "description_cn": "地毯出现金属污染物",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 metal_contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "metal_contamination",
+  "description_en": "Metal contamination — clearly visible on the carpet",
+  "description_cn": "金属污染物，在地毯表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 metal_contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "metal_contamination",
+  "description_en": "Metal contamination in the middle of the carpet",
+  "description_cn": "地毯的中部出现金属污染物",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 metal_contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "thread",
+  "description_en": "a photo of a carpet with a loose thread sticking out",
+  "description_cn": "地毯出现冒出的线头",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "thread",
+  "description_en": "A loose thread sticking out — clearly visible on the carpet",
+  "description_cn": "冒出的线头，在地毯表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": "thread",
+  "description_en": "A loose thread sticking out in the middle of the carpet",
+  "description_cn": "地毯的中部出现冒出的线头",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": null,
+  "description_en": "a flawless carpet with a smooth, clean surface",
+  "description_cn": "完好无损的地毯，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": null,
+  "description_en": "a normal carpet with uniform colour and no marks",
+  "description_cn": "正常的地毯，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": null,
+  "description_en": "an intact carpet with its usual shape and texture",
+  "description_cn": "完好的地毯，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": null,
+  "description_en": "a good carpet with no scratches, cracks or stains",
+  "description_cn": "完好的地毯，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": null,
+  "description_en": "a defect-free carpet photographed under normal lighting",
+  "description_cn": "没有毛病的地毯，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "carpet",
+  "class_cn": "地毯",
+  "defect_type": null,
+  "description_en": "a normal carpet, clean and undamaged",
+  "description_cn": "正常的地毯，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "bent",
+  "description_en": "a photo of a grid with a bent section",
+  "description_cn": "网格出现弯曲的部分",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "bent",
+  "description_en": "A bent section — clearly visible on the grid",
+  "description_cn": "弯曲的部分，在网格表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "bent",
+  "description_en": "A bent section in the mesh of the grid",
+  "description_cn": "网格的纹理里出现弯曲的部分",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "broken",
+  "description_en": "a photo of a grid with a broken strand",
+  "description_cn": "网格出现断裂的网格丝",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "broken",
+  "description_en": "A broken strand — clearly visible on the grid",
+  "description_cn": "断裂的网格丝，在网格表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "broken",
+  "description_en": "A broken strand in the mesh of the grid",
+  "description_cn": "网格的纹理里出现断裂的网格丝",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "glue",
+  "description_en": "a photo of a grid with glue stains",
+  "description_cn": "网格出现胶渍",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 glue 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "glue",
+  "description_en": "Glue stains — clearly visible on the grid",
+  "description_cn": "胶渍，在网格表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 glue 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "glue",
+  "description_en": "Glue stains in the mesh of the grid",
+  "description_cn": "网格的纹理里出现胶渍",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 glue 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "metal_contamination",
+  "description_en": "a photo of a grid with metal contamination",
+  "description_cn": "网格出现金属污染物",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 metal_contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "metal_contamination",
+  "description_en": "Metal contamination — clearly visible on the grid",
+  "description_cn": "金属污染物，在网格表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 metal_contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "metal_contamination",
+  "description_en": "Metal contamination in the mesh of the grid",
+  "description_cn": "网格的纹理里出现金属污染物",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 metal_contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "thread",
+  "description_en": "a photo of a grid with a loose thread",
+  "description_cn": "网格出现冒出的线头",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "thread",
+  "description_en": "A loose thread — clearly visible on the grid",
+  "description_cn": "冒出的线头，在网格表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": "thread",
+  "description_en": "A loose thread in the mesh of the grid",
+  "description_cn": "网格的纹理里出现冒出的线头",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": null,
+  "description_en": "a flawless grid with a smooth, clean surface",
+  "description_cn": "完好无损的网格，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": null,
+  "description_en": "a normal grid with uniform colour and no marks",
+  "description_cn": "正常的网格，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": null,
+  "description_en": "an intact grid with its usual shape and texture",
+  "description_cn": "完好的网格，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": null,
+  "description_en": "a good grid with no scratches, cracks or stains",
+  "description_cn": "完好的网格，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": null,
+  "description_en": "a defect-free grid photographed under normal lighting",
+  "description_cn": "没有毛病的网格，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "grid",
+  "class_cn": "网格",
+  "defect_type": null,
+  "description_en": "a normal grid, clean and undamaged",
+  "description_cn": "正常的网格，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "crack",
+  "description_en": "a photo of a hazelnut with a crack",
+  "description_cn": "榛子出现裂纹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "crack",
+  "description_en": "A crack — clearly visible on the hazelnut",
+  "description_cn": "裂纹，在榛子表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "crack",
+  "description_en": "A crack on the shell of the hazelnut",
+  "description_cn": "榛子的壳上出现裂纹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "cut",
+  "description_en": "a photo of a hazelnut with a cut",
+  "description_cn": "榛子出现被割开的口子",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "cut",
+  "description_en": "A cut — clearly visible on the hazelnut",
+  "description_cn": "被割开的口子，在榛子表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "cut",
+  "description_en": "A cut on the shell of the hazelnut",
+  "description_cn": "榛子的壳上出现被割开的口子",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "hole",
+  "description_en": "a photo of a hazelnut with a hole",
+  "description_cn": "榛子出现破洞",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 hole 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "hole",
+  "description_en": "A hole — clearly visible on the hazelnut",
+  "description_cn": "破洞，在榛子表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 hole 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "hole",
+  "description_en": "A hole on the shell of the hazelnut",
+  "description_cn": "榛子的壳上出现破洞",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 hole 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "print",
+  "description_en": "a photo of a hazelnut with a faulty print",
+  "description_cn": "榛子出现印刷缺陷",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 print 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "print",
+  "description_en": "A faulty print — clearly visible on the hazelnut",
+  "description_cn": "印刷缺陷，在榛子表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 print 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "print",
+  "description_en": "A faulty print on the shell of the hazelnut",
+  "description_cn": "榛子的壳上出现印刷缺陷",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 print 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": null,
+  "description_en": "a flawless hazelnut with a smooth, clean surface",
+  "description_cn": "完好无损的榛子，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": null,
+  "description_en": "a normal hazelnut with uniform colour and no marks",
+  "description_cn": "正常的榛子，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": null,
+  "description_en": "an intact hazelnut with its usual shape and texture",
+  "description_cn": "完好的榛子，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": null,
+  "description_en": "a good hazelnut with no scratches, cracks or stains",
+  "description_cn": "完好的榛子，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": null,
+  "description_en": "a defect-free hazelnut photographed under normal lighting",
+  "description_cn": "没有毛病的榛子，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": null,
+  "description_en": "a normal hazelnut, clean and undamaged",
+  "description_cn": "正常的榛子，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "color",
+  "description_en": "a photo of a leather with an abnormal colour patch",
+  "description_cn": "皮革出现颜色异常的区域",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "color",
+  "description_en": "An abnormal colour patch — clearly visible on the leather",
+  "description_cn": "颜色异常的区域，在皮革表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "color",
+  "description_en": "An abnormal colour patch on the surface of the leather",
+  "description_cn": "皮革的表面出现颜色异常的区域",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "cut",
+  "description_en": "a photo of a leather with a cut",
+  "description_cn": "皮革出现被割开的口子",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "cut",
+  "description_en": "A cut — clearly visible on the leather",
+  "description_cn": "被割开的口子，在皮革表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "cut",
+  "description_en": "A cut on the surface of the leather",
+  "description_cn": "皮革的表面出现被割开的口子",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "fold",
+  "description_en": "a photo of a leather with a fold crease",
+  "description_cn": "皮革出现折叠压痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 fold 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "fold",
+  "description_en": "A fold crease — clearly visible on the leather",
+  "description_cn": "折叠压痕，在皮革表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 fold 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "fold",
+  "description_en": "A fold crease on the surface of the leather",
+  "description_cn": "皮革的表面出现折叠压痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 fold 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "glue",
+  "description_en": "a photo of a leather with glue stains",
+  "description_cn": "皮革出现胶渍",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 glue 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "glue",
+  "description_en": "Glue stains — clearly visible on the leather",
+  "description_cn": "胶渍，在皮革表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 glue 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "glue",
+  "description_en": "Glue stains on the surface of the leather",
+  "description_cn": "皮革的表面出现胶渍",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 glue 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "poke",
+  "description_en": "a photo of a leather with a small poked hole",
+  "description_cn": "皮革出现被戳出的小孔",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 poke 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "poke",
+  "description_en": "A small poked hole — clearly visible on the leather",
+  "description_cn": "被戳出的小孔，在皮革表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 poke 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": "poke",
+  "description_en": "A small poked hole on the surface of the leather",
+  "description_cn": "皮革的表面出现被戳出的小孔",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 poke 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": null,
+  "description_en": "a flawless leather with a smooth, clean surface",
+  "description_cn": "完好无损的皮革，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": null,
+  "description_en": "a normal leather with uniform colour and no marks",
+  "description_cn": "正常的皮革，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": null,
+  "description_en": "an intact leather with its usual shape and texture",
+  "description_cn": "完好的皮革，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": null,
+  "description_en": "a good leather with no scratches, cracks or stains",
+  "description_cn": "完好的皮革，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": null,
+  "description_en": "a defect-free leather photographed under normal lighting",
+  "description_cn": "没有毛病的皮革，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "leather",
+  "class_cn": "皮革",
+  "defect_type": null,
+  "description_en": "a normal leather, clean and undamaged",
+  "description_cn": "正常的皮革，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "bent",
+  "description_en": "a photo of a metal nut with a bent shape",
+  "description_cn": "金属螺母出现弯曲变形",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "bent",
+  "description_en": "A bent shape — clearly visible on the metal nut",
+  "description_cn": "弯曲变形，在金属螺母表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "bent",
+  "description_en": "A bent shape on the surface of the metal nut",
+  "description_cn": "金属螺母的表面出现弯曲变形",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "color",
+  "description_en": "a photo of a metal nut with abnormal discolouration",
+  "description_cn": "金属螺母出现颜色异常",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "color",
+  "description_en": "Abnormal discolouration — clearly visible on the metal nut",
+  "description_cn": "颜色异常，在金属螺母表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "color",
+  "description_en": "Abnormal discolouration on the surface of the metal nut",
+  "description_cn": "金属螺母的表面出现颜色异常",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "flip",
+  "description_en": "a photo of a metal nut with a flipped-over orientation",
+  "description_cn": "金属螺母出现翻了个面",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 flip 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "flip",
+  "description_en": "A flipped-over orientation — clearly visible on the metal nut",
+  "description_cn": "翻了个面，在金属螺母表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 flip 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "flip",
+  "description_en": "A flipped-over orientation on the surface of the metal nut",
+  "description_cn": "金属螺母的表面出现翻了个面",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 flip 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "scratch",
+  "description_en": "a photo of a metal nut with a scratch",
+  "description_cn": "金属螺母出现划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "scratch",
+  "description_en": "A scratch — clearly visible on the metal nut",
+  "description_cn": "划痕，在金属螺母表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "scratch",
+  "description_en": "A scratch on the surface of the metal nut",
+  "description_cn": "金属螺母的表面出现划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": null,
+  "description_en": "a flawless metal nut with a smooth, clean surface",
+  "description_cn": "完好无损的金属螺母，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": null,
+  "description_en": "a normal metal nut with uniform colour and no marks",
+  "description_cn": "正常的金属螺母，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": null,
+  "description_en": "an intact metal nut with its usual shape and texture",
+  "description_cn": "完好的金属螺母，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": null,
+  "description_en": "a good metal nut with no scratches, cracks or stains",
+  "description_cn": "完好的金属螺母，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": null,
+  "description_en": "a defect-free metal nut photographed under normal lighting",
+  "description_cn": "没有毛病的金属螺母，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": null,
+  "description_en": "a normal metal nut, clean and undamaged",
+  "description_cn": "正常的金属螺母，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "color",
+  "description_en": "a photo of a pill with abnormal discolouration",
+  "description_cn": "药片出现颜色异常",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "color",
+  "description_en": "Abnormal discolouration — clearly visible on the pill",
+  "description_cn": "颜色异常，在药片表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "color",
+  "description_en": "Abnormal discolouration on the surface of the pill",
+  "description_cn": "药片的表面出现颜色异常",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "combined",
+  "description_en": "a pill with contamination stains and a crack",
+  "description_cn": "药片既有污染痕迹又有裂纹",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "combined",
+  "description_en": "a pill with a faulty imprint and a scratch on its surface",
+  "description_cn": "药片印字错误、表面还有划痕",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "combined",
+  "description_en": "a pill of the wrong type with abnormal discolouration",
+  "description_cn": "放错种类的药片、颜色也不正常",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "contamination",
+  "description_en": "a photo of a pill with contamination stains",
+  "description_cn": "药片出现污染痕迹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "contamination",
+  "description_en": "Contamination stains — clearly visible on the pill",
+  "description_cn": "污染痕迹，在药片表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "contamination",
+  "description_en": "Contamination stains on the surface of the pill",
+  "description_cn": "药片的表面出现污染痕迹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 contamination 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "crack",
+  "description_en": "a photo of a pill with a crack",
+  "description_cn": "药片出现裂纹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "crack",
+  "description_en": "A crack — clearly visible on the pill",
+  "description_cn": "裂纹，在药片表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "crack",
+  "description_en": "A crack on the surface of the pill",
+  "description_cn": "药片的表面出现裂纹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "faulty_imprint",
+  "description_en": "a photo of a pill with a faulty imprint",
+  "description_cn": "药片出现印字错误",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 faulty_imprint 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "faulty_imprint",
+  "description_en": "A faulty imprint — clearly visible on the pill",
+  "description_cn": "印字错误，在药片表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 faulty_imprint 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "faulty_imprint",
+  "description_en": "A faulty imprint on the surface of the pill",
+  "description_cn": "药片的表面出现印字错误",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 faulty_imprint 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "pill_type",
+  "description_en": "a photo of a pill with the wrong type",
+  "description_cn": "药片出现放错种类",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 pill_type 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "pill_type",
+  "description_en": "The wrong type — clearly visible on the pill",
+  "description_cn": "放错种类，在药片表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 pill_type 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "pill_type",
+  "description_en": "The wrong type on the surface of the pill",
+  "description_cn": "药片的表面出现放错种类",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 pill_type 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "scratch",
+  "description_en": "a photo of a pill with a scratch",
+  "description_cn": "药片出现划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "scratch",
+  "description_en": "A scratch — clearly visible on the pill",
+  "description_cn": "划痕，在药片表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": "scratch",
+  "description_en": "A scratch on the surface of the pill",
+  "description_cn": "药片的表面出现划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": null,
+  "description_en": "a flawless pill with a smooth, clean surface",
+  "description_cn": "完好无损的药片，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": null,
+  "description_en": "a normal pill with uniform colour and no marks",
+  "description_cn": "正常的药片，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": null,
+  "description_en": "an intact pill with its usual shape and texture",
+  "description_cn": "完好的药片，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": null,
+  "description_en": "a good pill with no scratches, cracks or stains",
+  "description_cn": "完好的药片，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": null,
+  "description_en": "a defect-free pill photographed under normal lighting",
+  "description_cn": "没有毛病的药片，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "pill",
+  "class_cn": "药片",
+  "defect_type": null,
+  "description_en": "a normal pill, clean and undamaged",
+  "description_cn": "正常的药片，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "manipulated_front",
+  "description_en": "a photo of a screw with a manipulated front end",
+  "description_cn": "螺丝出现被人动过的前端",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 manipulated_front 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "manipulated_front",
+  "description_en": "A manipulated front end — clearly visible on the screw",
+  "description_cn": "被人动过的前端，在螺丝表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 manipulated_front 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "manipulated_front",
+  "description_en": "A manipulated front end on the head of the screw",
+  "description_cn": "螺丝的头部出现被人动过的前端",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 manipulated_front 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "scratch_head",
+  "description_en": "a photo of a screw with a scratch on the head",
+  "description_cn": "螺丝出现头部划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch_head 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "scratch_head",
+  "description_en": "A scratch on the head — clearly visible on the screw",
+  "description_cn": "头部划痕，在螺丝表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch_head 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "scratch_head",
+  "description_en": "A scratch on the head on the head of the screw",
+  "description_cn": "螺丝的头部出现头部划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch_head 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "scratch_neck",
+  "description_en": "a photo of a screw with a scratch on the neck",
+  "description_cn": "螺丝出现颈部划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch_neck 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "scratch_neck",
+  "description_en": "A scratch on the neck — clearly visible on the screw",
+  "description_cn": "颈部划痕，在螺丝表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch_neck 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "scratch_neck",
+  "description_en": "A scratch on the neck on the head of the screw",
+  "description_cn": "螺丝的头部出现颈部划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch_neck 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "thread_side",
+  "description_en": "a photo of a screw with damaged thread on the side",
+  "description_cn": "螺丝出现侧面螺纹受损",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread_side 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "thread_side",
+  "description_en": "Damaged thread on the side — clearly visible on the screw",
+  "description_cn": "侧面螺纹受损，在螺丝表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread_side 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "thread_side",
+  "description_en": "Damaged thread on the side on the head of the screw",
+  "description_cn": "螺丝的头部出现侧面螺纹受损",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread_side 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "thread_top",
+  "description_en": "a photo of a screw with damaged thread on the top",
+  "description_cn": "螺丝出现顶部螺纹受损",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread_top 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "thread_top",
+  "description_en": "Damaged thread on the top — clearly visible on the screw",
+  "description_cn": "顶部螺纹受损，在螺丝表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread_top 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": "thread_top",
+  "description_en": "Damaged thread on the top on the head of the screw",
+  "description_cn": "螺丝的头部出现顶部螺纹受损",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 thread_top 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": null,
+  "description_en": "a flawless screw with a smooth, clean surface",
+  "description_cn": "完好无损的螺丝，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": null,
+  "description_en": "a normal screw with uniform colour and no marks",
+  "description_cn": "正常的螺丝，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": null,
+  "description_en": "an intact screw with its usual shape and texture",
+  "description_cn": "完好的螺丝，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": null,
+  "description_en": "a good screw with no scratches, cracks or stains",
+  "description_cn": "完好的螺丝，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": null,
+  "description_en": "a defect-free screw photographed under normal lighting",
+  "description_cn": "没有毛病的螺丝，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "screw",
+  "class_cn": "螺丝",
+  "defect_type": null,
+  "description_en": "a normal screw, clean and undamaged",
+  "description_cn": "正常的螺丝，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "crack",
+  "description_en": "a photo of a tile with a crack",
+  "description_cn": "瓷砖出现裂纹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "crack",
+  "description_en": "A crack — clearly visible on the tile",
+  "description_cn": "裂纹，在瓷砖表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "crack",
+  "description_en": "A crack on the surface of the tile",
+  "description_cn": "瓷砖的表面出现裂纹",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 crack 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "glue_strip",
+  "description_en": "a photo of a tile with a strip of glue",
+  "description_cn": "瓷砖出现粘着的一条胶",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 glue_strip 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "glue_strip",
+  "description_en": "A strip of glue — clearly visible on the tile",
+  "description_cn": "粘着的一条胶，在瓷砖表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 glue_strip 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "glue_strip",
+  "description_en": "A strip of glue on the surface of the tile",
+  "description_cn": "瓷砖的表面出现粘着的一条胶",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 glue_strip 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "gray_stroke",
+  "description_en": "a photo of a tile with a grey stroke mark",
+  "description_cn": "瓷砖出现灰色划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 gray_stroke 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "gray_stroke",
+  "description_en": "A grey stroke mark — clearly visible on the tile",
+  "description_cn": "灰色划痕，在瓷砖表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 gray_stroke 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "gray_stroke",
+  "description_en": "A grey stroke mark on the surface of the tile",
+  "description_cn": "瓷砖的表面出现灰色划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 gray_stroke 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "oil",
+  "description_en": "a photo of a tile with an oil stain",
+  "description_cn": "瓷砖出现油渍",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 oil 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "oil",
+  "description_en": "An oil stain — clearly visible on the tile",
+  "description_cn": "油渍，在瓷砖表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 oil 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "oil",
+  "description_en": "An oil stain on the surface of the tile",
+  "description_cn": "瓷砖的表面出现油渍",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 oil 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "rough",
+  "description_en": "a photo of a tile with a rough patch",
+  "description_cn": "瓷砖出现发糙的一块",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 rough 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "rough",
+  "description_en": "A rough patch — clearly visible on the tile",
+  "description_cn": "发糙的一块，在瓷砖表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 rough 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": "rough",
+  "description_en": "A rough patch on the surface of the tile",
+  "description_cn": "瓷砖的表面出现发糙的一块",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 rough 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": null,
+  "description_en": "a flawless tile with a smooth, clean surface",
+  "description_cn": "完好无损的瓷砖，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": null,
+  "description_en": "a normal tile with uniform colour and no marks",
+  "description_cn": "正常的瓷砖，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": null,
+  "description_en": "an intact tile with its usual shape and texture",
+  "description_cn": "完好的瓷砖，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": null,
+  "description_en": "a good tile with no scratches, cracks or stains",
+  "description_cn": "完好的瓷砖，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": null,
+  "description_en": "a defect-free tile photographed under normal lighting",
+  "description_cn": "没有毛病的瓷砖，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "tile",
+  "class_cn": "瓷砖",
+  "defect_type": null,
+  "description_en": "a normal tile, clean and undamaged",
+  "description_cn": "正常的瓷砖，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a photo of a toothbrush with damaged bristles",
+  "description_cn": "牙刷出现受损的刷毛",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 defective 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "Damaged bristles — clearly visible on the toothbrush",
+  "description_cn": "受损的刷毛，在牙刷表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 defective 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "Damaged bristles on the bristles of the toothbrush",
+  "description_cn": "牙刷的刷毛处出现受损的刷毛",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 defective 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": null,
+  "description_en": "a flawless toothbrush with a smooth, clean surface",
+  "description_cn": "完好无损的牙刷，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": null,
+  "description_en": "a normal toothbrush with uniform colour and no marks",
+  "description_cn": "正常的牙刷，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": null,
+  "description_en": "an intact toothbrush with its usual shape and texture",
+  "description_cn": "完好的牙刷，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": null,
+  "description_en": "a good toothbrush with no scratches, cracks or stains",
+  "description_cn": "完好的牙刷，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": null,
+  "description_en": "a defect-free toothbrush photographed under normal lighting",
+  "description_cn": "没有毛病的牙刷，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": null,
+  "description_en": "a normal toothbrush, clean and undamaged",
+  "description_cn": "正常的牙刷，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "bent_lead",
+  "description_en": "a photo of a transistor with a bent lead",
+  "description_cn": "晶体管出现引脚弯曲",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent_lead 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "bent_lead",
+  "description_en": "A bent lead — clearly visible on the transistor",
+  "description_cn": "引脚弯曲，在晶体管表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent_lead 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "bent_lead",
+  "description_en": "A bent lead on the case of the transistor",
+  "description_cn": "晶体管的外壳上出现引脚弯曲",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 bent_lead 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "cut_lead",
+  "description_en": "a photo of a transistor with a cut lead",
+  "description_cn": "晶体管出现引脚断裂",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut_lead 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "cut_lead",
+  "description_en": "A cut lead — clearly visible on the transistor",
+  "description_cn": "引脚断裂，在晶体管表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut_lead 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "cut_lead",
+  "description_en": "A cut lead on the case of the transistor",
+  "description_cn": "晶体管的外壳上出现引脚断裂",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 cut_lead 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "damaged_case",
+  "description_en": "a photo of a transistor with a damaged case",
+  "description_cn": "晶体管出现外壳破损",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 damaged_case 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "damaged_case",
+  "description_en": "A damaged case — clearly visible on the transistor",
+  "description_cn": "外壳破损，在晶体管表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 damaged_case 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "damaged_case",
+  "description_en": "A damaged case on the case of the transistor",
+  "description_cn": "晶体管的外壳上出现外壳破损",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 damaged_case 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "misplaced",
+  "description_en": "a photo of a transistor with a misplaced position",
+  "description_cn": "晶体管出现位置放错",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 misplaced 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "misplaced",
+  "description_en": "A misplaced position — clearly visible on the transistor",
+  "description_cn": "位置放错，在晶体管表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 misplaced 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "misplaced",
+  "description_en": "A misplaced position on the case of the transistor",
+  "description_cn": "晶体管的外壳上出现位置放错",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 misplaced 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": null,
+  "description_en": "a flawless transistor with a smooth, clean surface",
+  "description_cn": "完好无损的晶体管，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": null,
+  "description_en": "a normal transistor with uniform colour and no marks",
+  "description_cn": "正常的晶体管，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": null,
+  "description_en": "an intact transistor with its usual shape and texture",
+  "description_cn": "完好的晶体管，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": null,
+  "description_en": "a good transistor with no scratches, cracks or stains",
+  "description_cn": "完好的晶体管，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": null,
+  "description_en": "a defect-free transistor photographed under normal lighting",
+  "description_cn": "没有毛病的晶体管，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": null,
+  "description_en": "a normal transistor, clean and undamaged",
+  "description_cn": "正常的晶体管，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "color",
+  "description_en": "a photo of a wood with an abnormal colour patch",
+  "description_cn": "木材出现颜色异常的区域",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "color",
+  "description_en": "An abnormal colour patch — clearly visible on the wood",
+  "description_cn": "颜色异常的区域，在木材表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "color",
+  "description_en": "An abnormal colour patch on the surface of the wood",
+  "description_cn": "木材的表面出现颜色异常的区域",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 color 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "combined",
+  "description_en": "a piece of wood with a hole and a scratch",
+  "description_cn": "木材既有破洞又有划痕",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "combined",
+  "description_en": "a piece of wood with an abnormal colour patch and a liquid stain",
+  "description_cn": "木材颜色异常、还有液体污渍",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "combined",
+  "description_en": "a piece of wood with a liquid stain spreading around a hole",
+  "description_cn": "木材液体污渍围着破洞蔓延",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "hole",
+  "description_en": "a photo of a wood with a hole",
+  "description_cn": "木材出现破洞",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 hole 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "hole",
+  "description_en": "A hole — clearly visible on the wood",
+  "description_cn": "破洞，在木材表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 hole 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "hole",
+  "description_en": "A hole on the surface of the wood",
+  "description_cn": "木材的表面出现破洞",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 hole 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "liquid",
+  "description_en": "a photo of a wood with a liquid stain",
+  "description_cn": "木材出现液体污渍",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 liquid 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "liquid",
+  "description_en": "A liquid stain — clearly visible on the wood",
+  "description_cn": "液体污渍，在木材表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 liquid 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "liquid",
+  "description_en": "A liquid stain on the surface of the wood",
+  "description_cn": "木材的表面出现液体污渍",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 liquid 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "scratch",
+  "description_en": "a photo of a wood with a scratch",
+  "description_cn": "木材出现划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "scratch",
+  "description_en": "A scratch — clearly visible on the wood",
+  "description_cn": "划痕，在木材表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": "scratch",
+  "description_en": "A scratch on the surface of the wood",
+  "description_cn": "木材的表面出现划痕",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 scratch 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": null,
+  "description_en": "a flawless wood with a smooth, clean surface",
+  "description_cn": "完好无损的木材，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": null,
+  "description_en": "a normal wood with uniform colour and no marks",
+  "description_cn": "正常的木材，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": null,
+  "description_en": "an intact wood with its usual shape and texture",
+  "description_cn": "完好的木材，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": null,
+  "description_en": "a good wood with no scratches, cracks or stains",
+  "description_cn": "完好的木材，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": null,
+  "description_en": "a defect-free wood photographed under normal lighting",
+  "description_cn": "没有毛病的木材，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "wood",
+  "class_cn": "木材",
+  "defect_type": null,
+  "description_en": "a normal wood, clean and undamaged",
+  "description_cn": "正常的木材，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "broken_teeth",
+  "description_en": "a photo of a zipper with broken teeth",
+  "description_cn": "拉链出现断裂的拉链齿",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken_teeth 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "broken_teeth",
+  "description_en": "Broken teeth — clearly visible on the zipper",
+  "description_cn": "断裂的拉链齿，在拉链表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken_teeth 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "broken_teeth",
+  "description_en": "Broken teeth on the teeth of the zipper",
+  "description_cn": "拉链的齿上出现断裂的拉链齿",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 broken_teeth 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "combined",
+  "description_en": "a zipper with broken teeth and a rough surface",
+  "description_cn": "拉链齿断裂、表面还发糙",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "combined",
+  "description_en": "a zipper with split teeth and a defect on the fabric border",
+  "description_cn": "拉链齿开裂、布边也有缺陷",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "combined",
+  "description_en": "a zipper with squeezed, deformed teeth and a defect inside the fabric",
+  "description_cn": "拉链齿被挤压变形、布面内部也有缺陷",
+  "source": "LLM 扩写 v1（2026-12-05），combined 由该类真实缺陷类型两两组合而成，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "fabric_border",
+  "description_en": "a photo of a zipper with a defect on the fabric border",
+  "description_cn": "拉链出现布边缺陷",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 fabric_border 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "fabric_border",
+  "description_en": "A defect on the fabric border — clearly visible on the zipper",
+  "description_cn": "布边缺陷，在拉链表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 fabric_border 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "fabric_border",
+  "description_en": "A defect on the fabric border on the teeth of the zipper",
+  "description_cn": "拉链的齿上出现布边缺陷",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 fabric_border 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "fabric_interior",
+  "description_en": "a photo of a zipper with a defect inside the fabric",
+  "description_cn": "拉链出现布面内部缺陷",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 fabric_interior 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "fabric_interior",
+  "description_en": "A defect inside the fabric — clearly visible on the zipper",
+  "description_cn": "布面内部缺陷，在拉链表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 fabric_interior 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "fabric_interior",
+  "description_en": "A defect inside the fabric on the teeth of the zipper",
+  "description_cn": "拉链的齿上出现布面内部缺陷",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 fabric_interior 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "rough",
+  "description_en": "a photo of a zipper with a rough patch",
+  "description_cn": "拉链出现发糙的一块",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 rough 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "rough",
+  "description_en": "A rough patch — clearly visible on the zipper",
+  "description_cn": "发糙的一块，在拉链表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 rough 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "rough",
+  "description_en": "A rough patch on the teeth of the zipper",
+  "description_cn": "拉链的齿上出现发糙的一块",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 rough 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "split_teeth",
+  "description_en": "a photo of a zipper with split teeth",
+  "description_cn": "拉链出现开裂的拉链齿",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 split_teeth 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "split_teeth",
+  "description_en": "Split teeth — clearly visible on the zipper",
+  "description_cn": "开裂的拉链齿，在拉链表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 split_teeth 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "split_teeth",
+  "description_en": "Split teeth on the teeth of the zipper",
+  "description_cn": "拉链的齿上出现开裂的拉链齿",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 split_teeth 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "squeezed_teeth",
+  "description_en": "a photo of a zipper with squeezed, deformed teeth",
+  "description_cn": "拉链出现被挤压变形的拉链齿",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 squeezed_teeth 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "squeezed_teeth",
+  "description_en": "Squeezed, deformed teeth — clearly visible on the zipper",
+  "description_cn": "被挤压变形的拉链齿，在拉链表面清晰可见",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 squeezed_teeth 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": "squeezed_teeth",
+  "description_en": "Squeezed, deformed teeth on the teeth of the zipper",
+  "description_cn": "拉链的齿上出现被挤压变形的拉链齿",
+  "source": "模板生成 v0，以 MVTec AD 缺陷类型 squeezed_teeth 为种子（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": null,
+  "description_en": "a flawless zipper with a smooth, clean surface",
+  "description_cn": "完好无损的拉链，表面光滑干净",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": null,
+  "description_en": "a normal zipper with uniform colour and no marks",
+  "description_cn": "正常的拉链，颜色均匀、没有任何痕迹",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": null,
+  "description_en": "an intact zipper with its usual shape and texture",
+  "description_cn": "完好的拉链，形状和纹理都正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": null,
+  "description_en": "a good zipper with no scratches, cracks or stains",
+  "description_cn": "完好的拉链，没有划痕、裂纹或污渍",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": null,
+  "description_en": "a defect-free zipper photographed under normal lighting",
+  "description_cn": "没有毛病的拉链，光线正常",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "normal",
+  "class_name": "zipper",
+  "class_cn": "拉链",
+  "defect_type": null,
+  "description_en": "a normal zipper, clean and undamaged",
+  "description_cn": "正常的拉链，干净完整、没有损坏",
+  "source": "模板生成 v0，正常状态描述（周六可用 LLM 扩写润色）"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a toothbrush with splayed, bent bristles",
+  "description_cn": "牙刷刷毛外翻弯曲",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a photo of a toothbrush with several bristles missing",
+  "description_cn": "牙刷缺了几根刷毛",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a close-up of a toothbrush with frayed and uneven bristles",
+  "description_cn": "牙刷刷毛磨损不齐（特写）",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a toothbrush whose bristles are bent to one side",
+  "description_cn": "牙刷刷毛倒向一边",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a toothbrush with discoloured, worn-out bristles",
+  "description_cn": "牙刷刷毛变色磨损",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a photo of a toothbrush with crushed bristles near the head",
+  "description_cn": "牙刷头部附近刷毛被压扁",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a toothbrush with bristles that are visibly deformed and out of shape",
+  "description_cn": "牙刷刷毛明显变形走样",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a toothbrush with bristles that are tangled and matted together",
+  "description_cn": "牙刷刷毛缠结成团",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a toothbrush with broken bristle tips",
+  "description_cn": "牙刷刷毛尖端折断",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a photo of a toothbrush with uneven bristle length",
+  "description_cn": "牙刷刷毛长短不一",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a toothbrush with a tuft of bristles bent backwards",
+  "description_cn": "牙刷一撮刷毛向后弯折",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a defective toothbrush with damaged, irregular bristles",
+  "description_cn": "有缺陷的牙刷，刷毛损坏、不规则",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a toothbrush with sparse, thinned-out bristles",
+  "description_cn": "牙刷刷毛稀疏变薄",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a photo of a toothbrush with bristles sticking out at odd angles",
+  "description_cn": "牙刷刷毛朝奇怪的角度支棱出来",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "toothbrush",
+  "class_cn": "牙刷",
+  "defect_type": "defective",
+  "description_en": "a toothbrush with flattened bristles pressed against the handle",
+  "description_cn": "牙刷刷毛被压平贴在刷柄上",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 defective 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_large",
+  "description_en": "a bottle with a wide crack running down its side",
+  "description_cn": "瓶子侧面有一道很宽的裂缝",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 broken_large 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_large",
+  "description_en": "a photo of a bottle that is badly cracked and nearly broken apart",
+  "description_cn": "瓶子严重开裂、几乎碎成两半",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 broken_large 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_large",
+  "description_en": "a large crack splitting the bottle from neck to base",
+  "description_cn": "一道大裂缝从瓶口裂到瓶底",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 broken_large 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_small",
+  "description_en": "a bottle with a small crack near the neck",
+  "description_cn": "瓶子瓶口附近有一道小裂缝",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 broken_small 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_small",
+  "description_en": "a photo of a bottle with a fine hairline crack on its body",
+  "description_cn": "瓶身有一道细小的发丝裂纹",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 broken_small 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "broken_small",
+  "description_en": "a short thin crack near the base of the bottle",
+  "description_cn": "瓶子底部附近有一道短小的细裂缝",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 broken_small 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "contamination",
+  "description_en": "a bottle stained with dark contamination marks",
+  "description_cn": "瓶子沾着深色的污染痕迹",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 contamination 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "contamination",
+  "description_en": "a photo of a bottle with dirty smudges on its surface",
+  "description_cn": "瓶子表面有脏污痕迹",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 contamination 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "bottle",
+  "class_cn": "瓶子",
+  "defect_type": "contamination",
+  "description_en": "contamination stains spreading across the bottle",
+  "description_cn": "污染痕迹在瓶身上蔓延开",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 contamination 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "crack",
+  "description_en": "a hazelnut with a deep crack across its shell",
+  "description_cn": "榛子壳上有一道很深的裂缝",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 crack 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "crack",
+  "description_en": "a photo of a cracked hazelnut shell",
+  "description_cn": "开裂的榛子壳",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 crack 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "cut",
+  "description_en": "a hazelnut with a cut slicing through its shell",
+  "description_cn": "榛子壳被切开一道口子",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 cut 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "cut",
+  "description_en": "a photo of a hazelnut with a clean cut on one side",
+  "description_cn": "榛子一侧有一道整齐的切口",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 cut 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "hole",
+  "description_en": "a hazelnut shell with a small round hole",
+  "description_cn": "榛子壳上有一个小圆洞",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 hole 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "hazelnut",
+  "class_cn": "榛子",
+  "defect_type": "print",
+  "description_en": "a hazelnut with a smudged, faulty print",
+  "description_cn": "榛子印刷模糊、有缺陷",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 print 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "bent",
+  "description_en": "a metal nut bent out of shape",
+  "description_cn": "金属螺母弯曲变形",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 bent 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "bent",
+  "description_en": "a photo of a metal nut with one side bent inwards",
+  "description_cn": "金属螺母一侧向内弯折",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 bent 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "color",
+  "description_en": "a metal nut with rust-coloured discolouration",
+  "description_cn": "金属螺母出现锈色变色",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 color 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "color",
+  "description_en": "a photo of a metal nut with an abnormal dark patch",
+  "description_cn": "金属螺母上有一块颜色异常的深色斑",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 color 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "flip",
+  "description_en": "a metal nut lying flipped over on its back",
+  "description_cn": "金属螺母翻了个面朝下放着",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 flip 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "metal_nut",
+  "class_cn": "金属螺母",
+  "defect_type": "scratch",
+  "description_en": "a metal nut with a long scratch across its surface",
+  "description_cn": "金属螺母表面有一道长划痕",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 scratch 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "bent_lead",
+  "description_en": "a transistor with a bent lead sticking out sideways",
+  "description_cn": "晶体管引脚向一侧弯折",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 bent_lead 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "bent_lead",
+  "description_en": "a photo of a transistor whose leads are bent at an angle",
+  "description_cn": "晶体管引脚弯成一个角度",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 bent_lead 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "cut_lead",
+  "description_en": "a transistor with one lead cut short",
+  "description_cn": "晶体管一根引脚被剪断变短",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 cut_lead 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "cut_lead",
+  "description_en": "a photo of a transistor with a severed lead",
+  "description_cn": "晶体管引脚断裂缺失",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 cut_lead 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "damaged_case",
+  "description_en": "a transistor with a cracked and damaged case",
+  "description_cn": "晶体管外壳破裂损坏",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 damaged_case 为种子，待人工通读"
+ },
+ {
+  "kind": "defect",
+  "class_name": "transistor",
+  "class_cn": "晶体管",
+  "defect_type": "misplaced",
+  "description_en": "a transistor placed off-centre in its slot",
+  "description_cn": "晶体管在槽位里放偏了",
+  "source": "LLM 扩写 v1（2026-12-05），以 MVTec AD 缺陷类型 misplaced 为种子，待人工通读"
+ }
+]
